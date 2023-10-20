@@ -13,6 +13,8 @@ First, go to [Gstreamer download page](https://gstreamer.freedesktop.org/downloa
 
 We didn't tried MSVC versions
 
+You can install them in any order. But both must be installed. We recommend to use typical installation, and to not change the destination folder (`C:\gstreamer`).
+
 ### MingW 11.x
 
 If you followed [Fyne.io](https://fyne.io) documentation, you probably installed the latest version of MingW suite. But, [Go-Gst]() package seems to not compile on Windows with MingW > 11.
@@ -29,7 +31,7 @@ Then in your Windows Settings, add to the system (not the user) "Path" environme
 
 ## Test
 
-Try to clone this repository and start the videotest example:
+Try to clone this repository and start the `videotest` example:
 
 ```
 git clone https://github.com/metal3d/fyne-streamer
