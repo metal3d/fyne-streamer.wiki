@@ -2,9 +2,9 @@ Windows users may have bad experience to use Fyne-Streamer. This page explain ho
 
 > This methid is probably not the best and is, of course, adaptable.
 
-## Install requirements
+# Install requirements
 
-### Gstreamer
+## Install Gstreamer MingW version
 
 First, go to [Gstreamer download page](https://gstreamer.freedesktop.org/download/) and download both
 
@@ -17,7 +17,7 @@ You can install them in any order. But both must be installed. We recommend to u
 
 Then in your Windows Settings, add to the system (not the user) "Path" environment the "bin" directory of Gstreamer. For example, if you installed Gstreamer in `c:\gstreamer`, add this: `C:\gstreamer\1.0\mingw_x64\bin`.
 
-### MingW 11.x
+## MingW 11.x
 
 If you followed [Fyne.io](https://fyne.io) documentation, you probably installed the latest version of MingW suite. But, [Go-Gst]() package seems to not compile on Windows with MingW > 11.
 
