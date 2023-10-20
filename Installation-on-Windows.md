@@ -31,7 +31,7 @@ At this time, we recommand to use [Chocolatey]() and to install MingW 11 on your
 
 > At this time, you should be ready to compile your Fyne application using Fyne-Streamer widgets! Congratulations!
 
-## Test
+# Test
 
 Try to clone this repository and start the `videotest` example:
 
