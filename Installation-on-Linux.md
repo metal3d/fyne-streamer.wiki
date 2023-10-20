@@ -17,4 +17,5 @@ git clone https://github.com/metal3d/fyne-streamer
 cd fyne-streamer
 go run -v ./examples/videotest
 ```
+> Keep in mind that the first compilation could take a while, Go-Gst takes some times to compile the package.
 
