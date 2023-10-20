@@ -19,9 +19,9 @@ Then in your Windows Settings, add to the system (not the user) "Path" environme
 
 ## MingW 11.x
 
-If you followed [Fyne.io](https://fyne.io) documentation, you probably installed the latest version of MingW suite. But, [Go-Gst]() package seems to not compile on Windows with MingW > 11.
+If you followed [Fyne.io](https://fyne.io) documentation, you probably installed the latest version of MingW suite. But, [Go-Gst](https://github.com/go-gst/go-gst) package seems to not compile on Windows with MingW > 11.
 
-At this time, we recommand to use [Chocolatey]() and to install MingW 11 on your system.- 
+At this time, we recommand to use [Chocolatey](https://chocolatey.org/) and to install MingW 11 on your system.- 
 
 - Follow the [Individual installation](https://chocolatey.org/install#individual) to install `choco` command if you didn't have it yet
 - Install [MingW 11](https://community.chocolatey.org/packages/mingw/11.2.0.07112021) in a PowerShell command prompt: `choco install mingw --version=11.2.0.07112021`
