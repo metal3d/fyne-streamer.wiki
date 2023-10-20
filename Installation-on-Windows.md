@@ -27,6 +27,8 @@ At this time, we recommand to use [Chocolatey]() and to install MingW 11 on your
 - Install [MingW 11](https://community.chocolatey.org/packages/mingw/11.2.0.07112021) in a PowerShell command prompt: `choco install mingw --version=11.2.0.07112021`
 - Install also [PkgConfigLite](https://community.chocolatey.org/packages/pkgconfiglite) : `choco install pkgconfiglite`
 
+> It is strongly recommended to restart Windows now. The system path is not always changed everywhere. Also, if you use Visual Studio Code, close your terminal to force resetting environment variables.
+
 > At this time, you should be ready to compile your Fyne application using Fyne-Streamer widgets! Congratulations!
 
 ## Test
