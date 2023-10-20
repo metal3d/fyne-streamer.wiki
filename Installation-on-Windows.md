@@ -15,6 +15,8 @@ We didn't tried MSVC versions
 
 You can install them in any order. But both must be installed. We recommend to use typical installation, and to not change the destination folder (`C:\gstreamer`).
 
+Then in your Windows Settings, add to the system (not the user) "Path" environment the "bin" directory of Gstreamer. For example, if you installed Gstreamer in `c:\gstreamer`, add this: `C:\gstreamer\1.0\mingw_x64\bin`.
+
 ### MingW 11.x
 
 If you followed [Fyne.io](https://fyne.io) documentation, you probably installed the latest version of MingW suite. But, [Go-Gst]() package seems to not compile on Windows with MingW > 11.
@@ -24,8 +26,6 @@ At this time, we recommand to use [Chocolatey]() and to install MingW 11 on your
 - Follow the [Individual installation](https://chocolatey.org/install#individual) to install `choco` command if you didn't have it yet
 - Install [MingW 11](https://community.chocolatey.org/packages/mingw/11.2.0.07112021) in a PowerShell command prompt: `choco install mingw --version=11.2.0.07112021`
 - Install also [PkgConfigLite](https://community.chocolatey.org/packages/pkgconfiglite) : `choco install pkgconfiglite`
-
-Then in your Windows Settings, add to the system (not the user) "Path" environment the "bin" directory of Gstreamer. For example, if you installed Gstreamer in `c:\gstreamer`, add this: `C:\gstreamer\1.0\mingw_x64\bin`.
 
 > At this time, you should be ready to compile your Fyne application using Fyne-Streamer widgets! Congratulations!
 
